@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avion — About us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+
+  <!-- Верхний баннер (закрывается без JS через <details> или просто статичный) -->
+  <div class="top-banner">
+    <svg class="top-banner__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M3 7h10v8H3zM13 10h4l3 3v2h-7"/><circle cx="7" cy="17" r="1.5"/><circle cx="16" cy="17" r="1.5"/>
+    </svg>
+    <p class="top-banner__text">Free delivery on all orders over £50 with code easter checkout</p>
+  </div>
+
+  <!-- Шапка (вариант для страницы About us) -->
+  <header class="header header--about">
+    <div class="header__top header__top--about">
+      <a class="header__logo" href="index.html">Avion</a>
+
+      <div class="header__right">
+        <nav class="header__pages">
+          <a class="header__page-link" href="about.html">About us</a>
+          <a class="header__page-link" href="#">Contact</a>
+          <a class="header__page-link" href="#">Blog</a>
+        </nav>
+
+        <div class="header__actions">
+          <a class="header__icon-link" href="#" aria-label="Search">
+            <svg class="header__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
+          </a>
+          <a class="header__icon-link" href="#" aria-label="Cart">
+            <svg class="header__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 4h2l2.5 11h10L20 7H6.5"/><circle cx="9" cy="19" r="1.2"/><circle cx="17" cy="19" r="1.2"/></svg>
+          </a>
+          <a class="header__icon-link" href="#" aria-label="Account">
+            <svg class="header__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 18c1.5-2.5 9.5-2.5 11 0"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav nav--about">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="products.html">All products</a></li>
+        <li class="nav__item"><a class="nav__link" href="products.html">Plant pots</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Ceramics</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Tables</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Chairs</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Crockery</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Tableware</a></li>
+        <li class="nav__item"><a class="nav__link" href="#">Cutlery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    <!-- Главный заголовок -->
+    <section class="about-hero container">
+      <h1 class="about-hero__title">A brand built on the love of craftsmanship, quality and outstanding customer service</h1>
+    </section>
+
+    <!-- Блок 1: Текст слева, фото справа (используем готовые классы .about друга) -->
+    <section class="about">
+      <div class="about__content">
+        <div class="about__text-wrap">
+          <h2 class="about__title">From a studio in London to a global brand with over 400 outlets</h2>
+          <p class="about__text">When we started Avion, the idea was simple. Make high quality furniture affordable and available for the mass market.</p>
+          <p class="about__text">Handmade, and lovingly crafted furniture and homeware is what we live, breathe and design so our Chelsea boutique become the hotbed for the London interior design community.</p>
+        </div>
+        <a class="button button--light about__button" href="#">Get in touch</a>
+      </div>
+      <div class="about__image-wrap">
+        <img class="about__image" src="imges/about-studio.jpg" alt="Minimalist sofa with plants">
+      </div>
+    </section>
+
+    <!-- Блок 2: Фото слева, текст справа -->
+    <section class="about about--reverse">
+      <div class="about__image-wrap">
+        <img class="about__image" src="imges/about-service.jpg" alt="Bright minimalist interior with black sofa">
+      </div>
+      <div class="about__content">
+        <div class="about__text-wrap">
+          <h2 class="about__title">Our service isn’t just personal, it’s actually hyper personally exquisite</h2>
+          <p class="about__text">When we started Avion, the idea was simple. Make high quality furniture affordable and available for the mass market.</p>
+          <p class="about__text">Handmade, and lovingly crafted furniture and homeware is what we live, breathe and design so our Chelsea boutique become the hotbed for the London interior design community.</p>
+        </div>
+        <a class="button button--light about__button" href="#">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- Преимущества (скопировано из index.html друга, стили уже есть!) -->
+    <section class="features about-features container">
+      <h2 class="features__title">What makes our brand different</h2>
+      <ul class="features__list">
+        <li class="features__item">
+          <svg class="features__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h10v8H3zM13 10h4l3 3v2h-7"/><circle cx="7" cy="17" r="1.5"/><circle cx="16" cy="17" r="1.5"/></svg>
+          <h3 class="features__name">Next day as standard</h3>
+          <p class="features__text">Order before 3pm and get your order the next day as standard</p>
+        </li>
+        <li class="features__item">
+          <svg class="features__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+          <h3 class="features__name">Made by true artisans</h3>
+          <p class="features__text">Handmade crafted goods made with real passion and craftmanship</p>
+        </li>
+        <li class="features__item">
+          <svg class="features__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M6 10h12M6 14h4"/></svg>
+          <h3 class="features__name">Unbeatable prices</h3>
+          <p class="features__text">For our materials and quality you won’t find better prices anywhere</p>
+        </li>
+        <li class="features__item">
+          <svg class="features__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21v-9M12 12c0-4 2-6 6-6 0 4-2 6-6 6zM12 14c0-3-1.5-5-5-5 0 3 1.5 5 5 5z"/></svg>
+          <h3 class="features__name">Recycled packaging</h3>
+          <p class="features__text">We use 100% recycled packaging to ensure our footprint is manageable</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="newsletter newsletter--photo">
+      <div class="newsletter__photo-inner">
+        <h2 class="newsletter__title">Join the club and get the benefits</h2>
+        <p class="newsletter__text">Sign up for our newsletter and receive exclusive offers on new ranges, sales, pop up stores and more</p>
+
+        <ul class="newsletter__perks">
+          <li class="newsletter__perk">
+            <span class="newsletter__check">✓</span> Exclusive offers
+          </li>
+          <li class="newsletter__perk">
+            <span class="newsletter__check">✓</span> Free events
+          </li>
+          <li class="newsletter__perk">
+            <span class="newsletter__check">✓</span> Large discounts
+          </li>
+        </ul>
+
+        <form class="newsletter__form" action="#">
+          <input class="newsletter__input" type="email" placeholder="your@email.com" required>
+          <button class="newsletter__button" type="submit">Sign up</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <div class="footer__inner container">
+      <div class="footer__top">
+        <div class="footer__col">
+          <h3 class="footer__title">Menu</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="#">New arrivals</a></li>
+            <li><a class="footer__link" href="#">Best sellers</a></li>
+            <li><a class="footer__link" href="#">Recently viewed</a></li>
+            <li><a class="footer__link" href="#">Popular this week</a></li>
+            <li><a class="footer__link" href="products.html">All products</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__title">Categories</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="#">Crockery</a></li>
+            <li><a class="footer__link" href="#">Furniture</a></li>
+            <li><a class="footer__link" href="#">Homeware</a></li>
+            <li><a class="footer__link" href="#">Plant pots</a></li>
+            <li><a class="footer__link" href="#">Chairs</a></li>
+            <li><a class="footer__link" href="#">Crockery</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="footer__title">Our company</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="about.html">About us</a></li>
+            <li><a class="footer__link" href="#">Vacancies</a></li>
+            <li><a class="footer__link" href="#">Contact us</a></li>
+            <li><a class="footer__link" href="#">Privacy</a></li>
+            <li><a class="footer__link" href="#">Returns policy</a></li>
+          </ul>
+        </div>
+        <div class="footer__col footer__col--mailing">
+          <h3 class="footer__title">Join our mailing list</h3>
+          <form class="footer__form" action="#">
+            <input class="footer__input" type="email" placeholder="your@email.com" required>
+            <button class="footer__button" type="submit">Sign up</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">Copyright 2022 Avion LTD</p>
+        <ul class="socials">
+          <li class="socials__item">
+            <a class="socials__link" href="#" aria-label="LinkedIn">
+              <svg class="socials__icon" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM6.5 9.5V18h2.7V9.5H6.5zM7.85 5.8a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zM11 9.5V18h2.7v-4.4c0-1.2.5-2 1.5-2s1.3.8 1.3 2V18h2.7v-5c0-2.3-1.2-3.7-3.1-3.7-1.2 0-2 .6-2.4 1.2V9.5H11z"/></svg>
+            </a>
+          </li>
+          <li class="socials__item">
+            <a class="socials__link" href="#" aria-label="Facebook">
+              <svg class="socials__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1h-4.5v-7h2.4l.4-2.8h-2.8V9.5c0-.8.3-1.4 1.5-1.4h1.4V5.6c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6v2.1H9.5V14h2.3v7H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/></svg>
+            </a>
+          </li>
+          <li class="socials__item">
+            <a class="socials__link" href="#" aria-label="Instagram">
+              <svg class="socials__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </li>
+          <li class="socials__item">
+            <a class="socials__link" href="#" aria-label="Skype">
+              <svg class="socials__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 9c-.5-1-1.6-1.5-3-1.5-1.6 0-2.7.8-2.7 1.9 0 3 6 1.2 6 4.2 0 1.2-1.2 2-3 2-1.5 0-2.7-.6-3.2-1.8"/></svg>
+            </a>
+          </li>
+          <li class="socials__item">
+            <a class="socials__link" href="#" aria-label="Twitter">
+              <svg class="socials__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.2-.8.5-1.7.8-2.6 1-.8-.8-1.8-1.3-3-1.3-2.3 0-4.1 1.8-4.1 4.1 0 .3 0 .6.1.9-3.4-.2-6.4-1.8-8.4-4.3-.4.6-.6 1.3-.6 2.1 0 1.4.7 2.7 1.8 3.4-.7 0-1.3-.2-1.8-.5v.1c0 2 1.4 3.6 3.3 4-.3.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.6 2 2.8 3.8 2.8-1.4 1.1-3.2 1.8-5.1 1.8H2c1.8 1.2 4 1.8 6.3 1.8 7.5 0 11.7-6.3 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.1z"/></svg>
+            </a>
+          </li>
+          <li class="socials__item">
+            <a class="socials__link" href="#" aria-label="Pinterest">
+              <svg class="socials__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M10.5 20l1.5-6M9.5 11c0-2 1.5-3 3-3 1.7 0 2.8 1.2 2.8 2.8 0 2-1.2 3.7-2.9 3.7-1 0-1.6-.6-1.8-1"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
