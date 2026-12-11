@@ -698,3 +698,41 @@ button, input { font: inherit; border: 0; }
     margin-top: 32px;
   }
 }
+
+
+
+/* ========== Cart Interactive & Suggestions ========== */
+.stepper__btn {
+  background: transparent;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: color .2s;
+}
+
+.stepper__btn:hover {
+  color: var(--color-dark);
+}
+
+.cart__empty {
+  padding: 32px 0;
+  color: var(--color-muted);
+  border-bottom: 1px solid #ebe8f4;
+}
+
+.cart-suggestions {
+  max-width: 1244px;
+  padding-top: 64px;
+  padding-bottom: 32px;
+}
+
+.cart-suggestions__title {
+  margin-bottom: 24px;
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.product-card__add-btn {
+  width: 100%;
+  margin-top: 16px;
+}
