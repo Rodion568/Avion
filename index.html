@@ -188,6 +188,33 @@
   </main>
 
 
+   <!-- Кнопка наверх -->
+  <button class="scroll-top" id="scrollTopBtn" type="button" aria-label="Наверх">
+    <svg class="scroll-top__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <script>
+    const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        scrollTopBtn.classList.add('scroll-top--visible');
+      } else {
+        scrollTopBtn.classList.remove('scroll-top--visible');
+      }
+    });
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+  </script>
+
+
   <footer class="footer">
     <div class="footer__inner container">
       <div class="footer__top">
