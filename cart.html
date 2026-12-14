@@ -8,7 +8,7 @@
 </head>
 <body class="page">
 
-  <!-- Шапка (идентична index.html друга, добавлена кнопка бургера для мобилки) -->
+  <!-- Шапка -->
   <header class="header">
     <div class="header__top">
       <a class="header__icon-link header__search" href="#" aria-label="Search">
@@ -45,17 +45,15 @@
     <section class="cart container">
       <h1 class="cart__title">Your shopping cart</h1>
 
-      <!-- Шапка таблицы (на мобилке скрыта, как в макете) -->
       <div class="cart__head">
         <span>Product</span>
         <span>Quantity</span>
         <span class="cart__head-total">Total</span>
       </div>
 
-      <!-- Список товаров -->
-      <div class="cart__list">
+      <div class="cart__list" id="cartList">
         <!-- Товар 1 -->
-        <article class="cart-item">
+        <article class="cart-item" data-id="graystone-vase" data-price="85">
           <div class="cart-item__product">
             <div class="cart-item__image-wrap">
               <img class="cart-item__image" src="imges/cart-graystone.jpg" alt="Graystone vase">
@@ -65,20 +63,19 @@
               <p class="cart-item__desc">A timeless ceramic vase with a tri color grey glaze.</p>
               <p class="cart-item__price">£85</p>
 
-              <!-- Степпер количества для мобильной версии -->
               <div class="stepper stepper--mobile">
-                <span class="stepper__btn">−</span>
+                <button class="stepper__btn" type="button" data-action="decrease" aria-label="Decrease quantity">−</button>
                 <span class="stepper__value">1</span>
-                <span class="stepper__btn">+</span>
+                <button class="stepper__btn" type="button" data-action="increase" aria-label="Increase quantity">+</button>
               </div>
             </div>
           </div>
 
           <div class="cart-item__quantity">
             <div class="stepper">
-              <span class="stepper__btn">−</span>
+              <button class="stepper__btn" type="button" data-action="decrease" aria-label="Decrease quantity">−</button>
               <span class="stepper__value">1</span>
-              <span class="stepper__btn">+</span>
+              <button class="stepper__btn" type="button" data-action="increase" aria-label="Increase quantity">+</button>
             </div>
           </div>
 
@@ -86,7 +83,7 @@
         </article>
 
         <!-- Товар 2 -->
-        <article class="cart-item">
+        <article class="cart-item" data-id="basic-white-vase" data-price="125">
           <div class="cart-item__product">
             <div class="cart-item__image-wrap">
               <img class="cart-item__image" src="imges/cart-white-vase.jpg" alt="Basic white vase">
@@ -94,22 +91,21 @@
             <div class="cart-item__info">
               <h2 class="cart-item__name">Basic white vase</h2>
               <p class="cart-item__desc">Beautiful and simple this is one for the classics</p>
-              <p class="cart-item__price">£85</p>
+              <p class="cart-item__price">£125</p>
 
-              <!-- Степпер количества для мобильной версии -->
               <div class="stepper stepper--mobile">
-                <span class="stepper__btn">−</span>
+                <button class="stepper__btn" type="button" data-action="decrease" aria-label="Decrease quantity">−</button>
                 <span class="stepper__value">1</span>
-                <span class="stepper__btn">+</span>
+                <button class="stepper__btn" type="button" data-action="increase" aria-label="Increase quantity">+</button>
               </div>
             </div>
           </div>
 
           <div class="cart-item__quantity">
             <div class="stepper">
-              <span class="stepper__btn">−</span>
+              <button class="stepper__btn" type="button" data-action="decrease" aria-label="Decrease quantity">−</button>
               <span class="stepper__value">1</span>
-              <span class="stepper__btn">+</span>
+              <button class="stepper__btn" type="button" data-action="increase" aria-label="Increase quantity">+</button>
             </div>
           </div>
 
@@ -117,19 +113,102 @@
         </article>
       </div>
 
-      <!-- Итог и кнопка оформления -->
+      <p class="cart__empty" id="cartEmpty" hidden>Your cart is empty. Add items below.</p>
+
       <div class="cart__summary">
         <div class="cart__subtotal-row">
           <span class="cart__subtotal-label">Subtotal</span>
-          <span class="cart__subtotal-value">£210</span>
+          <span class="cart__subtotal-value" id="cartSubtotal">£210</span>
         </div>
         <p class="cart__note">Taxes and shipping are calculated at checkout</p>
         <a class="button cart__checkout-btn" href="#">Go to checkout</a>
       </div>
     </section>
+
+    <!-- Блок добавления новых карточек в корзину -->
+    <section class="cart-suggestions container">
+      <h2 class="cart-suggestions__title">You might also like</h2>
+      <ul class="products__list products__list--4">
+        <li class="products__item">
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__image" src="imges/Photo.png" alt="The Dandy chair">
+            </div>
+            <h3 class="product-card__name">The Dandy chair</h3>
+            <p class="product-card__price">£250</p>
+            <button
+              class="button button--primary product-card__add-btn"
+              type="button"
+              data-add-id="dandy-chair"
+              data-add-name="The Dandy chair"
+              data-add-desc="Classic minimalist chair with oak legs."
+              data-add-price="250"
+              data-add-img="imges/Photo.png"
+            >Add to cart</button>
+          </div>
+        </li>
+
+        <li class="products__item">
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__image" src="imges/Photo-1.png" alt="Rustic Vase Set">
+            </div>
+            <h3 class="product-card__name">Rustic Vase Set</h3>
+            <p class="product-card__price">£155</p>
+            <button
+              class="button button--primary product-card__add-btn"
+              type="button"
+              data-add-id="rustic-vase-set"
+              data-add-name="Rustic Vase Set"
+              data-add-desc="Handcrafted textured ceramic vases."
+              data-add-price="155"
+              data-add-img="imges/Photo-1.png"
+            >Add to cart</button>
+          </div>
+        </li>
+
+        <li class="products__item">
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__image" src="imges/Photo-2.png" alt="The Silky Vase">
+            </div>
+            <h3 class="product-card__name">The Silky Vase</h3>
+            <p class="product-card__price">£125</p>
+            <button
+              class="button button--primary product-card__add-btn"
+              type="button"
+              data-add-id="silky-vase"
+              data-add-name="The Silky Vase"
+              data-add-desc="Smooth matte finish ceramic vase."
+              data-add-price="125"
+              data-add-img="imges/Photo-2.png"
+            >Add to cart</button>
+          </div>
+        </li>
+
+        <li class="products__item">
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__image" src="imges/Photo-3.png" alt="The Lucy Lamp">
+            </div>
+            <h3 class="product-card__name">The Lucy Lamp</h3>
+            <p class="product-card__price">£399</p>
+            <button
+              class="button button--primary product-card__add-btn"
+              type="button"
+              data-add-id="lucy-lamp"
+              data-add-name="The Lucy Lamp"
+              data-add-desc="Modern sculptural table lamp."
+              data-add-price="399"
+              data-add-img="imges/Photo-3.png"
+            >Add to cart</button>
+          </div>
+        </li>
+      </ul>
+    </section>
   </main>
 
-  <!-- Футер (идентичен index.html друга) -->
+  <!-- Футер -->
   <footer class="footer">
     <div class="footer__inner container">
       <div class="footer__top">
@@ -211,5 +290,6 @@
     </div>
   </footer>
 
+  <script src="cart.js"></script>
 </body>
 </html>
